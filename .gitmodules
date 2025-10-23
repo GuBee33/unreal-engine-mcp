@@ -1,0 +1,6 @@
+[submodule "FlopperamUnrealMCP/Plugins/UnrealMCP"]
+	path = FlopperamUnrealMCP/Plugins/UnrealMCP
+	url = https://github.com/GuBee33/UnrealMCP-Plugin.git
+[submodule "UE-MCPServer"]
+	path = UE-MCPServer
+	url = https://github.com/GuBee33/UE-MCPServer.git
